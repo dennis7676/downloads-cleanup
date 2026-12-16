@@ -1,0 +1,14 @@
+{
+  "name": "downloads-cleanup-catalog",
+  "owner": {
+    "name": "dennis7676"
+  },
+  "plugins": [
+    {
+      "name": "downloads-cleanup",
+      "source": "./plugins/downloads-cleanup",
+      "description": "Preview where downloaded files belong and move only the files you select."
+    }
+  ],
+  "description": "Preview where downloaded files belong and move only the files you select."
+}

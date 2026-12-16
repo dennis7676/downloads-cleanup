@@ -1,0 +1,9 @@
+{
+  "name": "downloads-cleanup",
+  "version": "1.0.0",
+  "description": "Preview where downloaded files belong and move only the files you select.",
+  "author": {
+    "name": "dennis7676"
+  },
+  "license": "MIT"
+}

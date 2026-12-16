@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "directory": "Downloads",
+  "folders": {
+    "documents": "Documents",
+    "media": "Pictures",
+    "data": "Data",
+    "reading": "Reading",
+    "personal": "Personal"
+  },
+  "patterns": {
+    "*research*": "reading",
+    "*catalog*": "reading",
+    "*report*": "documents",
+    "*health*": "personal",
+    "client_secret_*.json": "personal",
+    "takeout-*": "data",
+    "screenshot*": "media"
+  },
+  "extensions": {
+    "documents": ["pdf", "docx", "xlsx", "ppt", "pptx"],
+    "media": ["png", "jpg", "jpeg", "gif", "webp", "svg", "wav", "mp3", "mp4", "m4a"],
+    "data": ["csv", "zip"]
+  }
+}
